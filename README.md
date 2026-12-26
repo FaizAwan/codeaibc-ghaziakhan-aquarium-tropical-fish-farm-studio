@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-aquarium-tropical-fish-farm-studio
-aquarium-tropical-fish-farm-studio by Ghazia Khan
+# aquarium-tropical-fish-farm-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/aquarium-tropical-fish-farm-studio/
